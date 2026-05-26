@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+/* Brand and theme tokens — light mode defaults __Lizz */
+:root {
+  --background: #ffffff;
+  --foreground: #0f0a1a;
+  --surface: #ffffff;
+  --surface-muted: #f9f6ff;
+  --border: #ede8f5;
+  --brand: #B500B2;
+  --brand-hover: #920090;
+  --brand-light: #f5e8ff;
+  --brand-text-on-dark: #D946EF;
+  --surface-dark: #1c1425;
+  --muted-text: #6b6480;
+}
+
+/* Dark mode overrides via system preference __Lizz */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #121018;
+    --foreground: #f0e8ff;
+    --surface: #1c1425;
+    --surface-muted: #180f22;
+    --border: #2d2040;
+    --brand: #D946EF;
+    --brand-hover: #c020d4;
+    --brand-light: #2d1040;
+    --muted-text: #9a85b0;
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-border-theme: var(--border);
+  --color-brand: var(--brand);
+  --color-brand-hover: var(--brand-hover);
+  --color-brand-light: var(--brand-light);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
